@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Главные новости — новостной портал</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container brand">
+        <h1>Главные новости</h1>
+        <nav aria-label="Основная навигация">
+          <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#categories">Категории</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="layout">
+        <section aria-labelledby="news-heading">
+          <h2 id="news-heading" class="sr-only">Лента новостей</h2>
+          <div id="newsGrid" class="news-grid" aria-live="polite"></div>
+        </section>
+
+        <aside aria-labelledby="top-heading">
+          <h3 id="top-heading">Топ‑5 популярных</h3>
+          <ol id="topList"></ol>
+        </aside>
+      </div>
+    </main>
+
+    <footer id="contacts">
+      <div class="container">
+        <p class="muted">
+          © <span id="year"></span> Главные новости. Все права защищены.
+        </p>
+        <p class="muted">
+          Пишите нам: <a href="mailto:editor@headlines.ru">editor@headlines.ru</a>
+        </p>
+      </div>
+    </footer>
+
+    <noscript>
+      Для работы интерактивных элементов включите JavaScript. Без него
+      отображаются только статические части страницы.
+    </noscript>
+
+    <script defer src="script.js"></script>
+  </body>
+</html>
